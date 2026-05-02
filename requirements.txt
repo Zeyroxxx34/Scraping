@@ -1,0 +1,9 @@
+beautifulsoup4
+requests
+PyYAML
+rapidfuzz
+pytest
+selenium
+webdriver-manager
+undetected-chromedriver
+setuptools

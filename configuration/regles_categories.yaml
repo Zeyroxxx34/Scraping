@@ -1,0 +1,47 @@
+allowed_final_categories:
+  - mode
+  - restauration
+  - beaute
+  - loisirs
+  - services
+  - autres
+
+normalization:
+  fuzzy_threshold: 90
+
+source_category_mapping:
+  mode: mode
+  fashion: mode
+  restauration: restauration
+  food: restauration
+  beauty: beaute
+  beaute: beaute
+  loisirs: loisirs
+  entertainment: loisirs
+  services: services
+
+name_keywords:
+  mode:
+    - mode
+    - fashion
+    - couture
+    - style
+  restauration:
+    - cafe
+    - food
+    - resto
+    - burger
+    - pizza
+  beaute:
+    - beauty
+    - parfum
+    - cosmet
+  loisirs:
+    - cinema
+    - game
+    - loisirs
+  services:
+    - banque
+    - assurance
+    - telecom
+    - service

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+logs/*.log
+logs/**/*.log
+data/raw/*
+!data/raw/.gitkeep
+data/staging/*
+!data/staging/.gitkeep
+data/final/*
+!data/final/.gitkeep
+data/history/*
+!data/history/.gitkeep

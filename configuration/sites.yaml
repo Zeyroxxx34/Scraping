@@ -1,0 +1,16 @@
+centres:
+  - id_centre: FR_WESTFIELD_LES4TEMPS
+    nom_centre: Westfield Les 4 Temps
+    pays: FR
+    pages:
+      - url: https://www.westfield.com/fr/france/les4temps/boutiques
+        methode: selenium
+        cle_analyseur: cartes_westfield
+
+  - id_centre: FR_WESTFIELD_FORUMDESHALLES
+    nom_centre: Westfield Forum des Halles
+    pays: FR
+    pages:
+      - url: https://www.westfield.com/fr/france/forumdeshalles/boutiques
+        methode: selenium
+        cle_analyseur: cartes_westfield

@@ -1,0 +1,10 @@
+http:
+  timeout_secondes: 15 #Délai d'attente pour les requêtes HTTP en secondes
+  tentatives: 2 #Nombre de tentatives en cas d'échec de la requête
+  delai_secondes: 0.2 #Délai entre les requêtes
+
+evenements:
+  seuil_fermeture_runs_manquants: 2 #Nombre de runs manquants avant de considérer une boutique comme fermée
+
+qualite:
+  ratio_succes_source_min: 0.8 #Ratio minimum de succès de collecte de source pour que le contrôle de qualité passe
