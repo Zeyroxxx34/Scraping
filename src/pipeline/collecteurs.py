@@ -118,10 +118,6 @@ def _collecter_selenium(url: str, timeout: int) -> tuple[int, str, str]:
         time.sleep(3)
         html = driver.page_source
 
-        print("=== TAILLE HTML ===", len(html))
-        print("=== CONTIENT ZARA ===", "Zara" in html)
-        print("=== CONTIENT BOUTIQUES ===", "/boutiques/" in html)
-
         return 200, html, ""
     except Exception as erreur:
         return 0, "", f"Erreur Selenium: {erreur}"

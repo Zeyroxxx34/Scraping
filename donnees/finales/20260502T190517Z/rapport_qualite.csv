@@ -1,0 +1,6 @@
+id_run,nom_controle,statut,details
+20260502T190517Z,unicite_cle_magasin,ECHOUE,uniques=365 total=367
+20260502T190517Z,nuls_critiques_magasins,REUSSI,lignes_nuls_critiques=0
+20260502T190517Z,categories_autorisees,ECHOUE,lignes_categories_invalides=367
+20260502T190517Z,format_timestamp_evenement,REUSSI,lignes_timestamp_evenement_invalides=0
+20260502T190517Z,ratio_succes_collecte_source,REUSSI,ratio_succes=1.0

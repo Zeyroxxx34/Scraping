@@ -1,0 +1,16 @@
+{
+  "id_run": "20260502T190517Z",
+  "timestamp_run": "2026-05-02T19:05:17.441440+00:00",
+  "statut_global": "ECHOUE",
+  "nombre_controles": 5,
+  "controles_echoues": [
+    "unicite_cle_magasin",
+    "categories_autorisees"
+  ],
+  "comptes_lignes": {
+    "centres": 2,
+    "magasins": 367,
+    "evenements": 365,
+    "sources_pages": 2
+  }
+}

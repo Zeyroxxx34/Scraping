@@ -1,0 +1,3 @@
+id_run,timestamp_run,id_centre,nom_centre,pays,nombre_magasins,nombre_magasins_mode,pct_mode
+20260502T190517Z,2026-05-02T19:05:17.441440+00:00,FR_WESTFIELD_LES4TEMPS,Westfield Les 4 Temps,FR,248,0,0.0
+20260502T190517Z,2026-05-02T19:05:17.441440+00:00,FR_WESTFIELD_FORUMDESHALLES,Westfield Forum des Halles,FR,119,0,0.0
